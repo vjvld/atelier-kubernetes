@@ -40,11 +40,11 @@
 9. Sur quels nœuds se trouvent vos 3 réplicas ? Collez la sortie de `kubectl get pods -l app=site -o wide`.
    ```
    NAME                    READY   STATUS    RESTARTS   AGE   IP          NODE               NOMINATED NODE   READINESS GATES
-site-7f855999f5-8z4rt   1/1     Running   0          29m   10.42.1.8   k3d-lab-agent-1    <none>           <none>
-site-7f855999f5-mt4bc   1/1     Running   0          28m   10.42.2.6   k3d-lab-server-0   <none>           <none>
-site-7f855999f5-xnkpd   1/1     Running   0          29m   10.42.0.9   k3d-lab-agent-0    <none>           <none>
+   site-7f855999f5-8z4rt   1/1     Running   0          29m   10.42.1.8   k3d-lab-agent-1    <none>           <none>
+   site-7f855999f5-mt4bc   1/1     Running   0          28m   10.42.2.6   k3d-lab-server-0   <none>           <none>
+   site-7f855999f5-xnkpd   1/1     Running   0          29m   10.42.0.9   k3d-lab-agent-0    <none>           <none>
 
-   ``` ````
+   ```
 10. Avec l'image `nginx:9.99`, quel statut avait le pod ? Quelle commande vous a donné la cause ?
     > ErrImagePull -> on a l'information avec la commande kubectl describe pod -l app=site
 11. Pendant la panne, le site restait-il accessible ? Pourquoi ?
